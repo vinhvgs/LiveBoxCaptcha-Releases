@@ -1,11 +1,12 @@
 {
-  "versionCode": 118,
-  "versionName": "1.5.7-test",
-  "apkUrl": "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.5.6/LiveBoxCaptcha-v1.5.6.apk",
-  "sha256": "a22f7016447c6ad925a6157f28be592abf67ac69800efd45c3cc335ba5d691ec",
-  "size": 1404269,
-  "notes": [
-    "Ban thu nghiem OTA tu GitHub Releases"
-  ],
-  "mandatory": false
+    "versionCode":  118,
+    "versionName":  "1.5.7",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.5.7/LiveBoxCaptcha-v1.5.7.apk",
+    "sha256":  "3b0419429b5ec5426bcd1fd92be4b3fad38a2a49766b5bd4df1fc830f7eb155e",
+    "size":  1404329,
+    "notes":  [
+                  "OTA: bo qua cache CDN khi kiem tra ban moi (raw.githubusercontent cache ~5 phut).",
+                  "Manifest version hien thi dung so voi APK."
+              ],
+    "mandatory":  false
 }
