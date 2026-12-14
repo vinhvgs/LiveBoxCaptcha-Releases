@@ -1,0 +1,14 @@
+{
+    "versionCode":  117,
+    "versionName":  "1.5.6",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.5.6/LiveBoxCaptcha-v1.5.6.apk",
+    "sha256":  "a22f7016447c6ad925a6157f28be592abf67ac69800efd45c3cc335ba5d691ec",
+    "size":  1404269,
+    "notes":  [
+                  "Chi phat hien captcha khi co cau truc that (node captcha/verify hoac WebView dialog).",
+                  "Sua nhan sai ve quyen chup man hinh, chong vong lap ngat/ket noi tro nang.",
+                  "Log mirror ra logcat (LBC-*), onUnbind ghi lai danh sach tro nang.",
+                  "OTA chuyen sang GitHub Releases."
+              ],
+    "mandatory":  false
+}
