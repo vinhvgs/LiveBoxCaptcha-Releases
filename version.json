@@ -1,9 +1,11 @@
 {
-    "versionCode":  118,
-    "versionName":  "1.5.7",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.5.7/LiveBoxCaptcha-v1.5.7.apk",
-    "sha256":  "5c75cbdfbccd37f8edc12c9f2f267be589cb134d749cbca9e2b4b8d6fd92d174",
-    "size":  1405689,
-    "notes":  "OTA: kiem tra cache CDN + fallback GitHub Releases API khi manifest con cu.",
+    "versionCode":  119,
+    "versionName":  "1.5.8",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.5.8/LiveBoxCaptcha-v1.5.8.apk",
+    "sha256":  "0a04f8f35a2cad4f4c6b5bb778e60f38bf99725c8d435354298791541c744e52",
+    "size":  1409709,
+    "notes":  [
+                  "Bong bong noi moi: tu thu ve goc man hinh khi tha, panel day du (trang thai, ban quyen, thiet bi, log, hanh dong), giao dien toi cyan, keo panel bang header, cham ngoai de dong."
+              ],
     "mandatory":  false
 }
