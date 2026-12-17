@@ -1,13 +1,12 @@
 {
-    "versionCode":  121,
-    "versionName":  "1.6.0",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.6.0/LiveBoxCaptcha-v1.6.0.apk",
-    "sha256":  "af89ff517e1367096d3a9dc4a3bb80388818b6f5f63b055b86ef0510840e6b8b",
-    "size":  1412441,
+    "versionCode":  122,
+    "versionName":  "1.6.1",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.6.1/LiveBoxCaptcha-v1.6.1.apk",
+    "sha256":  "79fcd35549afca7759a1ddfca01cc5fbe9c9f0234e328be032e78868583f8233",
+    "size":  1412801,
     "notes":  [
-                  "Solver: them 3 chien luoc nhan dang (darkhole/template/outline), chon ket qua tin cay nhat",
-                  "Chi huy sau 3 lan that bai duoc reset khi captcha moi xuat hien; giam tam dung 20s -\u003e 5s",
-                  "Anh chan doan luu ra thu muc ngoai (adb pull duoc)"
+                  "Keeper danh thuc app qua broadcast ky chu ky (signature permission) de app tu bat lai Tro nang",
+                  "Khong can cap quyen ADB cho Keeper."
               ],
     "mandatory":  false
 }
