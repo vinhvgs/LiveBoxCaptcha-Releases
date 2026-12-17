@@ -1,12 +1,11 @@
 {
-    "versionCode":  122,
-    "versionName":  "1.6.1",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.6.1/LiveBoxCaptcha-v1.6.1.apk",
-    "sha256":  "79fcd35549afca7759a1ddfca01cc5fbe9c9f0234e328be032e78868583f8233",
-    "size":  1412801,
+    "versionCode":  123,
+    "versionName":  "1.6.2",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.6.2/LiveBoxCaptcha-v1.6.2.apk",
+    "sha256":  "8f1071d480d36f7d6d53b67477fd7c99c56a0ff2570e175d0a854175affc5a00",
+    "size":  1412857,
     "notes":  [
-                  "Keeper danh thuc app qua broadcast ky chu ky (signature permission) de app tu bat lai Tro nang",
-                  "Khong can cap quyen ADB cho Keeper."
+                  "Keeper 1.0.2: giam tan suat danh thuc khi app chinh chua co quyen ADB; app log ro huong dan."
               ],
     "mandatory":  false
 }
