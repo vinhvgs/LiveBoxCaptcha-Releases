@@ -1,13 +1,13 @@
 {
-    "versionCode":  120,
-    "versionName":  "1.5.9",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.5.9/LiveBoxCaptcha-v1.5.9.apk",
-    "sha256":  "5359f617b3fd13034a080bbcdd4a22d05f652e1466913613fbc24f1026c4c80f",
-    "size":  1409729,
+    "versionCode":  121,
+    "versionName":  "1.6.0",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.6.0/LiveBoxCaptcha-v1.6.0.apk",
+    "sha256":  "af89ff517e1367096d3a9dc4a3bb80388818b6f5f63b055b86ef0510840e6b8b",
+    "size":  1412441,
     "notes":  [
-                  "Bong bong noi: tu thu ve goc man hinh khi tha, nho vi tri; panel day du (trang thai, han dung, thiet bi, ban quyen, log gan nhat)",
-                  "Keo panel bang header, cham ngoai de dong, hieu ung mo mo",
-                  "Giao dien toi cyan, chip hanh dong: Mo app / Quyen / Cap nhat / An bong bong"
+                  "Solver: them 3 chien luoc nhan dang (darkhole/template/outline), chon ket qua tin cay nhat",
+                  "Chi huy sau 3 lan that bai duoc reset khi captcha moi xuat hien; giam tam dung 20s -\u003e 5s",
+                  "Anh chan doan luu ra thu muc ngoai (adb pull duoc)"
               ],
     "mandatory":  false
 }
