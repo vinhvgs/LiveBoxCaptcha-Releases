@@ -1,11 +1,11 @@
 {
-    "versionCode":  126,
-    "versionName":  "1.7.1",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.1/LiveBoxCaptcha-v1.7.1.apk",
-    "sha256":  "277754dddcdbcc752c54de9c23feb3abe5a272f47cf04a3c786df8e6e301fb12",
-    "size":  2347101,
+    "versionCode":  127,
+    "versionName":  "1.7.2",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.2/LiveBoxCaptcha-v1.7.2.apk",
+    "sha256":  "a3de0a5d67ddd3fb5c00d07d64d4e5028cb296b1bc2d2e44a760abd0d8256ea6",
+    "size":  2347297,
     "notes":  [
-                  "Thu nghiem cap nhat trong app: them lai REQUEST_INSTALL_PACKAGES + PackageInstaller tren nen 1.7.0 da giam quyen."
+                  "Cập nhật trong app + log chẩn đoán API latest."
               ],
     "mandatory":  false
 }
