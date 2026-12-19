@@ -1,11 +1,11 @@
 {
-    "versionCode":  124,
-    "versionName":  "1.6.3",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.6.3/LiveBoxCaptcha-v1.6.3.apk",
-    "sha256":  "4ec2a1dff262dcf340d59a11105c1eb68207038cffada3067162440c21af46b8",
-    "size":  1412833,
+    "versionCode":  125,
+    "versionName":  "1.7.0",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.0/LiveBoxCaptcha-v1.7.0.apk",
+    "sha256":  "6368871acf2a571a55774c6419fec7278b2e5cbd6f837a527a1ea1c4b2f6cc75",
+    "size":  2334497,
     "notes":  [
-                  "Bo tu Captcha khoi ten app, nhan tro nang, thong bao va giao dien (LiveBox / Bo giai tu dong)."
+                  "Giam bo quyen rui ro: bo SYSTEM_ALERT_WINDOW (bong bong thanh accessibility overlay), bo REQUEST_INSTALL_PACKAGES (OTA mo trinh duyet), bo REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, bo MediaProjection; yeu cau Android 11+."
               ],
     "mandatory":  false
 }
