@@ -1,11 +1,13 @@
 {
-    "versionCode":  128,
-    "versionName":  "1.7.3",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.3/LiveBoxCaptcha-v1.7.3.apk",
-    "sha256":  "92486840cdd97588b4db095674aa70e455c767770785e7fefadd59325387ecbd",
-    "size":  2350965,
+    "versionCode":  129,
+    "versionName":  "1.7.4",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.4/LiveBoxCaptcha-v1.7.4.apk",
+    "sha256":  "6f784aa0c944d67ae8b1f07f35c7fc6265316af2fee76957f8aef0b35e0f5e9c",
+    "size":  2406361,
     "notes":  [
-                  "Giao dien moi: header co dinh (phien ban + nut cap nhat), the quyen 2x2, man cap nhat moi; sua crash startForeground cua Bong bong."
+                  "Sửa lỗi bản quyền sau khi khởi động lại máy \u0026 giữ key khi đổi key",
+                  "Sửa treo màn hình cập nhật OTA, tự bật lại bong bóng nổi \u0026 hiển thị đúng hạn dùng",
+                  "Tối ưu hiệu năng, sửa nhật ký bảo mật Worker \u0026 cập nhật Keeper 1.0.5"
               ],
     "mandatory":  false
 }
