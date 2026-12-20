@@ -1,14 +1,14 @@
 {
-    "versionCode":  133,
-    "versionName":  "1.7.8",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.8/LiveBoxCaptcha-v1.7.8.apk",
-    "sha256":  "7651991f259b3cd953100dbd596976d9f6bd91f6a4b0603131e9d00dac8134b1",
-    "size":  2439041,
+    "versionCode":  134,
+    "versionName":  "1.8.0",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.8.0/LiveBoxCaptcha-v1.8.0.apk",
+    "sha256":  "89c15eeb453b4dcce7d12fd51106cd76bd8660bb9bc6039a99e3ef2d46239630",
+    "size":  2439037,
     "notes":  [
-                  "Bong bóng nổi tách riêng nút (—) thu gọn bảng và nút (✕) tắt bong bóng giống OpenVirtualCam",
-                  "Tự nhận diện ngay màn hình đang mở khi vừa bật công cụ hoặc kết nối lại Trợ năng",
-                  "Tự xác thực mượt khi mở lại app sau thời gian nghỉ dài và khóa chặt Offline Grace khi bị gỡ thiết bị",
-                  "Hộp thoại bỏ tối ưu pin 1 chạm và tự động báo bản cập nhật mới trên màn hình chính"
+                  "Phiên bản v1.8.0 ổn định dài hạn cho dàn máy và người dùng cá nhân",
+                  "Giữ nguyên trạng thái chạy nền của key cũ khi nhập thử key mới ở màn Đổi key",
+                  "Nới khoảng cách nút (—) và (✕) trên bong bóng nổi, tự kiểm tra bản cập nhật ngầm cho máy treo nền",
+                  "Tự tắt lưu ảnh chẩn đoán khi khởi động lại để bảo vệ RAM/bộ nhớ và tự dọn nhật ký cũ trên máy chủ"
               ],
     "mandatory":  false
 }
