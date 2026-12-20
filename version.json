@@ -1,12 +1,14 @@
 {
-    "versionCode":  130,
-    "versionName":  "1.7.5",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.5/LiveBoxCaptcha-v1.7.5.apk",
-    "sha256":  "6f58cd960809db9324662eceaceb163035e44a547b7192cb0ef6cd3119fb2089",
-    "size":  2422745,
+    "versionCode":  131,
+    "versionName":  "1.7.6",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.6/LiveBoxCaptcha-v1.7.6.apk",
+    "sha256":  "8769baeec107e32e49933468a8c79df4e8c4df6f6ab1a14c5828931f96e9d421",
+    "size":  2439129,
     "notes":  [
-                  "Tối ưu giao diện app (Hero KPI, Log copy/mở rộng, Update/License mới)",
-                  "Thiết kế lại bong bóng nổi 46dp tự thu mép mờ \u0026 HUD 1 hàng gọn"
+                  "Tối ưu giới hạn tần suất cho dàn box chung IP mạng và bộ đệm làm mới bản quyền",
+                  "Chuẩn hoá bộ đếm trạng thái dịch vụ trợ năng, chữ ký ảnh và giải phóng bộ nhớ node",
+                  "Khóa bảo vệ điều hướng bản quyền, hộp thoại xác nhận gỡ key và tải cập nhật OTA an toàn",
+                  "Cập nhật LiveBox Keeper v1.0.6 đồng bộ quyền bảo vệ chéo"
               ],
     "mandatory":  false
 }
