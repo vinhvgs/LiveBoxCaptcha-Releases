@@ -1,14 +1,13 @@
 {
-    "versionCode":  134,
-    "versionName":  "1.8.0",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.8.0/LiveBoxCaptcha-v1.8.0.apk",
-    "sha256":  "89c15eeb453b4dcce7d12fd51106cd76bd8660bb9bc6039a99e3ef2d46239630",
-    "size":  2439037,
+    "versionCode":  135,
+    "versionName":  "1.8.1",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.8.1/LiveBoxCaptcha-v1.8.1.apk",
+    "sha256":  "6c666930aa690d95d37ea678308636e996b7d780bf03dae838a0e1954b0360f5",
+    "size":  2458065,
     "notes":  [
-                  "Phiên bản v1.8.0 ổn định dài hạn cho dàn máy và người dùng cá nhân",
-                  "Giữ nguyên trạng thái chạy nền của key cũ khi nhập thử key mới ở màn Đổi key",
-                  "Nới khoảng cách nút (—) và (✕) trên bong bóng nổi, tự kiểm tra bản cập nhật ngầm cho máy treo nền",
-                  "Tự tắt lưu ảnh chẩn đoán khi khởi động lại để bảo vệ RAM/bộ nhớ và tự dọn nhật ký cũ trên máy chủ"
+                  "Thêm cấp quyền tự duy trì 1 chạm qua Root cho máy đã Root / Box Phone",
+                  "Tự động bật Trợ năng, tắt tối ưu pin và cấp quyền chạy nền ngay sau khi cấp Root",
+                  "Mã hoá chuỗi lệnh hệ thống trong thư viện native bảo vệ"
               ],
     "mandatory":  false
 }
