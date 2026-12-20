@@ -1,14 +1,14 @@
 {
-    "versionCode":  131,
-    "versionName":  "1.7.6",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.6/LiveBoxCaptcha-v1.7.6.apk",
-    "sha256":  "8769baeec107e32e49933468a8c79df4e8c4df6f6ab1a14c5828931f96e9d421",
-    "size":  2439129,
+    "versionCode":  132,
+    "versionName":  "1.7.7",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.7/LiveBoxCaptcha-v1.7.7.apk",
+    "sha256":  "f13a175b9da39c94fbf5b8499f2048211d3ef859527e40c63119b6a16cb794be",
+    "size":  2438997,
     "notes":  [
-                  "Tối ưu giới hạn tần suất cho dàn box chung IP mạng và bộ đệm làm mới bản quyền",
-                  "Chuẩn hoá bộ đếm trạng thái dịch vụ trợ năng, chữ ký ảnh và giải phóng bộ nhớ node",
-                  "Khóa bảo vệ điều hướng bản quyền, hộp thoại xác nhận gỡ key và tải cập nhật OTA an toàn",
-                  "Cập nhật LiveBox Keeper v1.0.6 đồng bộ quyền bảo vệ chéo"
+                  "Khoá chặt danh sách ghim chữ ký phiên bản APK và giới hạn số lần gỡ thiết bị trong 24h",
+                  "Tự ẩn bong bóng và bảng HUD khi chụp màn hình để không tự che hộp thoại",
+                  "Tự động kết nối xác thực lại bản quyền ngay khi có Wi-Fi sau khi mất điện",
+                  "Cập nhật LiveBox Keeper v1.0.7 tương thích chuẩn khởi động nền Android 12+"
               ],
     "mandatory":  false
 }
