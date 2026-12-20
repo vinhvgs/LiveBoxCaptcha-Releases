@@ -1,13 +1,12 @@
 {
-    "versionCode":  129,
-    "versionName":  "1.7.4",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.4/LiveBoxCaptcha-v1.7.4.apk",
-    "sha256":  "6f784aa0c944d67ae8b1f07f35c7fc6265316af2fee76957f8aef0b35e0f5e9c",
-    "size":  2406361,
+    "versionCode":  130,
+    "versionName":  "1.7.5",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.7.5/LiveBoxCaptcha-v1.7.5.apk",
+    "sha256":  "6f58cd960809db9324662eceaceb163035e44a547b7192cb0ef6cd3119fb2089",
+    "size":  2422745,
     "notes":  [
-                  "Sửa lỗi bản quyền sau khi khởi động lại máy \u0026 giữ key khi đổi key",
-                  "Sửa treo màn hình cập nhật OTA, tự bật lại bong bóng nổi \u0026 hiển thị đúng hạn dùng",
-                  "Tối ưu hiệu năng, sửa nhật ký bảo mật Worker \u0026 cập nhật Keeper 1.0.5"
+                  "Tối ưu giao diện app (Hero KPI, Log copy/mở rộng, Update/License mới)",
+                  "Thiết kế lại bong bóng nổi 46dp tự thu mép mờ \u0026 HUD 1 hàng gọn"
               ],
     "mandatory":  false
 }
