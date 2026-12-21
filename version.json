@@ -1,13 +1,12 @@
 {
-    "versionCode":  136,
-    "versionName":  "1.8.2",
-    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.8.2/LiveBoxCaptcha-v1.8.2.apk",
-    "sha256":  "e41c7fe5c8d7f24505f7a09b551016efec388b3cd95328d9559f9823e8b3277c",
+    "versionCode":  137,
+    "versionName":  "1.8.3",
+    "apkUrl":  "https://github.com/vinhvgs/LiveBoxCaptcha-Releases/releases/download/v1.8.3/LiveBoxCaptcha-v1.8.3.apk",
+    "sha256":  "c9ceef4230497450100fe07d27141ee7c9ffbd1f0da72d21245d01cb903bab1e",
     "size":  2458061,
     "notes":  [
-                  "Sửa lỗi bong bóng nổi và cửa sổ hệ thống ghi đè nhận diện ứng dụng đang mở",
-                  "Chống nghẽn lịch quét khi giao diện nền chuyển động liên tục",
-                  "Chuyển xử lý bộ đệm ảnh chụp sang luồng nền và ẩn bong bóng bằng alpha mượt không nháy"
+                  "Phát hiện và cảnh báo rõ khi Trợ năng đã bật nhưng bị tool khác (UiAutomation / uiautomator2) chiếm quyền",
+                  "Tương thích chạy song song cùng TikBox Studio v1.6.7+"
               ],
     "mandatory":  false
 }
